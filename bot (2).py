@@ -37,9 +37,9 @@ except ImportError:
 
 # ═══════════════ CONFIG ═══════════════
 API_ID       = int(os.getenv("API_ID", "39662504"))
-API_HASH     = os.getenv("API_HASH", "")
-BOT_TOKEN    = os.getenv("BOT_TOKEN", "YOUR_BOT_TOKEN_HERE")
-OWNER_ID     = int(os.getenv("OWNER_ID", "0"))
+API_HASH     = os.getenv("API_HASH", "eca739f28db4f12737a0d418f4a77343")
+BOT_TOKEN    = os.getenv("BOT_TOKEN", "ERROR: Could not open requirements file: [Errno 2] No such file or directory: 'requirements.txt")
+OWNER_ID     = int(os.getenv("OWNER_ID", "9286043112"))
 OWNER_DISPLAY_NAME = os.getenv("OWNER_NAME", "Mohd Shahnawaz")
 
 WEATHER_API_KEY = os.getenv("WEATHER_API_KEY", "")
